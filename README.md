@@ -3,9 +3,6 @@
 Control your computer's media playback and volume with hand gestures,
 using your webcam. Built with Python, MediaPipe, and OpenCV.
 
-## Demo
-[Watch the demo](demo.mp4)
-
 ## Features
 - Real-time hand landmark detection (21 points) with MediaPipe HandLandmarker
 - Rule-based gesture recognition using landmark distances,
@@ -32,10 +29,10 @@ Commands only run while the status shows **ACTIVE**.
 ## Installation
 ```bash
 pip install -r requirements.txt
-python live_gesture.py
+streamlit run app.py
 ```
 The hand landmarker model downloads automatically on first run.
-Press **Q** in the camera window to quit.
+Press **Stop** in the sidebar to stop the camera.
 
 ## Requirements
 - Windows (volume control uses `pycaw`)
@@ -61,3 +58,10 @@ Press **Q** in the camera window to quit.
 - Train a small classifier on collected landmark data
 - Support more than one hand
 - Cross-platform volume control
+
+## Evaluation
+```bash
+python collect_data.py
+python evaluate.py
+```
+Results are saved in `results/`.
