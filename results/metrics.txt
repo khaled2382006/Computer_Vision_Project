@@ -1,0 +1,23 @@
+Accuracy: 0.984
+
+               precision    recall  f1-score   support
+
+  CLOSED FIST       0.90      1.00      0.95       150
+      OK SIGN       1.00      1.00      1.00       150
+   ONE FINGER       1.00      1.00      1.00       150
+    OPEN PALM       0.96      1.00      0.98       150
+THREE FINGERS       1.00      1.00      1.00       150
+  THUMBS DOWN       1.00      0.99      1.00       150
+    THUMBS UP       1.00      0.89      0.94       150
+  TWO FINGERS       1.00      0.97      0.98       150
+  VOLUME MODE       1.00      1.00      1.00       150
+
+     accuracy                           0.98      1350
+    macro avg       0.99      0.98      0.98      1350
+ weighted avg       0.99      0.98      0.98      1350
+
+original: 0.993
+rotate -15: 0.996
+rotate 15: 0.959
+darker: 0.978
+brighter: 0.993
